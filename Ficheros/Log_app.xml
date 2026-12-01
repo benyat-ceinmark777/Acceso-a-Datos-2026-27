@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-11-27T19:04:08.760058600Z</date>
+  <millis>1795806248760</millis>
+  <nanos>58600</nanos>
+  <sequence>0</sequence>
+  <logger>ev_2.Ejercicio_Loggers</logger>
+  <level>INFO</level>
+  <class>ev_2.Ejercicio_Loggers</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Configuración cargada: Puerto = 8080Debug = true</message>
+</record>
+</log>
